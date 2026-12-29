@@ -18,7 +18,7 @@ Instead of requiring travelers to use multiple platforms for flights, hotels, de
 
 The platform begins with global transportation visibility and expands into a complete travel experience.
 
-### Core ecosystem
+ ### Core ecosystem
 
 ✈️ Aircraft  
 🚢 Ships & Cruises  
