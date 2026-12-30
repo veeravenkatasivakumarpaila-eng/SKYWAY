@@ -35,7 +35,7 @@ The platform begins with global transportation visibility and expands into a com
 
 ---
 
-# 🗺️ Global Interactive Map
+ # 🗺️ Global Interactive Map
 
 The Skyway map is the primary interface of the platform.
 
