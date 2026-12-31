@@ -6,7 +6,7 @@ Skyway is a next-generation global travel and transportation platform designed t
 
 The vision is simple:
 
-> **Track the world. Discover your destination. Plan your journey. Book everything. Travel smarter.**
+ > **Track the world. Discover your destination. Plan your journey. Book everything. Travel smarter.**
 
 ---
 
